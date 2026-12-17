@@ -76,8 +76,11 @@ h3{font-size:var(--fs-item);font-weight:700;color:var(--cream);margin:0 0 8px;li
 /* 머리 줄 */
 .hd{background:var(--navy);border-bottom:1px solid var(--rule)}
 .hdi{height:86px;display:flex;align-items:center;gap:24px}
-.logo{display:flex;align-items:center;gap:12px;text-decoration:none;margin-right:auto}
-.ldot{width:10px;height:10px;border-radius:50%;background:var(--gold);box-shadow:0 0 0 4px rgba(201,164,92,.18);flex:none}
+.logo{display:flex;align-items:center;gap:14px;text-decoration:none;margin-right:auto}
+/* 바수 로고(파일 색 그대로) | 세로 선 | 바른수익 */
+.lmark{display:block;height:22px;width:auto;flex:none}
+.lsep{display:block;width:1px;height:28px;background:var(--cellline);flex:none}
+@media (max-width:760px){.lmark{height:18px}.lsep{height:24px}}
 .logo b{display:block;font-family:var(--fserif);font-weight:600;font-size:var(--fs-sub);color:var(--cream);line-height:1.2}
 .logo small{display:block;font-family:var(--fnum);font-weight:700;font-size:var(--fs-tag);letter-spacing:.12em;color:var(--desc2);line-height:1.4}
 .menu{display:flex;gap:28px}
@@ -480,7 +483,7 @@ body.editing #secs>[data-sec].sec-off{display:block;opacity:.38}
 </head>
 <body>
 <header class="hd"><div class="wrap hdi">
-  <a class="logo" href="#top" aria-label="맨 위로"><i class="ldot"></i><span><b data-k="n_brand"></b><small data-k="n_brand_en"></small></span></a>
+  <a class="logo" href="#top" aria-label="맨 위로"><img class="lmark" src="/assets/basu_logo_cream.svg" alt="BASU" width="67" height="22"><i class="lsep" aria-hidden="true"></i><span><b data-k="n_brand"></b><small data-k="n_brand_en"></small></span></a>
   <nav class="menu" aria-label="구역 이동"><a href="#s-live" data-k="n_nav1"></a><a href="#s-bt" data-k="n_nav2"></a><a href="#s-ai" data-k="n_nav3"></a><a href="#s-faq" data-k="n_nav4"></a></nav>
   <a class="btn gold sm" data-go="channel" target="_blank" rel="noopener"><span data-k="n_hd_btn"></span></a>
 </div></header>
@@ -1095,7 +1098,7 @@ body.editing #secs>[data-sec].sec-off{display:block;opacity:.38}
  "n_nav2": "9년 검증",
  "n_nav3": "AI에게 묻기",
  "n_nav4": "자주 묻는 질문",
- "n_hd_btn": "무료 기록방 입장",
+ "n_hd_btn": "무료 브리핑방 입장",
  "n_apply_url": "",
  "n_dm_id": "",
  "n_photo_url": "",
@@ -1110,7 +1113,7 @@ body.editing #secs>[data-sec].sec-off{display:block;opacity:.38}
  "n_sub1": "검증한 가설 132개 중 살아남은 하나, BASU-132.",
  "n_sub2": "번 날도 잃은 날도, 실계좌 기록은 전부 공개합니다.",
  "n_cta1": "신호 1기 대기 신청 →",
- "n_cta2": "무료 기록방 먼저 보기 ↗",
+ "n_cta2": "무료 브리핑방 먼저 보기 ↗",
  "n_hero_note": "신청은 무료이고, 신청 순서대로 안내드립니다",
  "n_dm": "1:1 문의 ↗",
  "n_chip1": "<b>{운영일}일째</b> 업비트 실계좌 공개 운용",
@@ -1235,7 +1238,7 @@ body.editing #secs>[data-sec].sec-off{display:block;opacity:.38}
  "n_fin_h2b": "기록부터 보세요.",
  "n_fin_note": "신청서는 세 칸 — 텔레그램 아이디, 시작 금액대, 어디서 알게 됐는지.",
  "n_fin_cta1": "신호 1기 대기 신청 →",
- "n_fin_cta2": "무료 기록방 보기 ↗",
+ "n_fin_cta2": "무료 브리핑방 보기 ↗",
  "n_recent": "최근 4년 9개월은 연 {최근연수익률}",
  "n_ft_brand": "바른수익",
  "n_ft_disc": "이 기록은 과거 검증 결과와 운영자 계좌 기록이며 투자 권유가 아닙니다. 미래 수익을 약속하지 않습니다. 원금 손실이 날 수 있고, 과거보다 큰 폭락이 오면 낙폭은 여기 적힌 숫자보다 깊어질 수 있습니다.",
