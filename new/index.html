@@ -87,6 +87,15 @@ h3{font-size:var(--fs-item);font-weight:700;color:var(--cream);margin:0 0 8px;li
 .menu a{font-size:var(--fs-mini);color:var(--lab);text-decoration:none;min-height:44px;display:inline-flex;align-items:center}
 .menu a:hover{color:var(--cream)}
 @media (max-width:760px){.hdi{height:68px}.menu{display:none}}
+/* 휴대폰 머리 줄: 한 줄 유지 (컴퓨터는 그대로) */
+@media (max-width:760px){
+  .logo{gap:10px}
+  .logo small{display:none}
+  .logo b{font-size:17px;white-space:nowrap}
+  .btn.sm.hdbtn{font-size:13px;white-space:nowrap;padding:10px 12px;min-height:44px;flex:none}
+  .hdbtn span{white-space:nowrap}
+  .logo{flex:none}
+}
 
 /* 첫 화면 */
 .hero{background:var(--g-hero);padding:112px 0 104px}
@@ -486,7 +495,7 @@ body.editing #secs>[data-sec].sec-off{display:block;opacity:.38}
 <header class="hd"><div class="wrap hdi">
   <a class="logo" href="#top" aria-label="맨 위로"><img class="lmark" src="/assets/basu_logo_cream.svg" alt="BASU" width="67" height="22"><i class="lsep" aria-hidden="true"></i><span><b data-k="n_brand"></b><small data-k="n_brand_en"></small></span></a>
   <nav class="menu" aria-label="구역 이동"><a href="#s-live" data-k="n_nav1"></a><a href="#s-bt" data-k="n_nav2"></a><a href="#s-ai" data-k="n_nav3"></a><a href="#s-faq" data-k="n_nav4"></a></nav>
-  <a class="btn gold sm" data-go="channel" target="_blank" rel="noopener"><span data-k="n_hd_cta"></span></a>
+  <a class="btn gold sm hdbtn" data-go="channel" target="_blank" rel="noopener"><span data-k="n_hd_cta"></span></a>
 </div></header>
 
 <div class="cfg" id="cfg" data-sname="편집 전용 칸"><div class="wrap">
