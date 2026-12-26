@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-26 06:01:37",
+ "generated_at": "2026-12-26 09:01:44",
  "asof": "2026-12-26 05:00:00",
  "start_date": "2026-06-19",
  "capital_history": [
@@ -1561,8 +1561,8 @@
  "channel_url": "https://t.me/basu_proof",
  "ytd": {
   "year": 2026,
-  "asof": "2026-12-25",
-  "basu_pct": 2.79,
-  "btc_pct": -48.34
+  "asof": "2026-12-26",
+  "basu_pct": 2.95,
+  "btc_pct": -47.49
  }
 }
