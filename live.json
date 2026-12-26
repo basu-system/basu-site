@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-26 18:02:18",
- "asof": "2026-12-26 13:00:00",
+ "generated_at": "2026-12-26 22:02:26",
+ "asof": "2026-12-26 21:00:00",
  "start_date": "2026-06-19",
  "capital_history": [
   {
@@ -14,9 +14,9 @@
    "note": "추가 입금"
   }
  ],
- "realized_pnl": 261564,
- "twr_pct": 3.5941,
- "open_positions": 1,
+ "realized_pnl": 325056,
+ "twr_pct": 3.8134,
+ "open_positions": 0,
  "equity_steps": [
   {
    "t": "2026-06-19 00:00:00",
@@ -213,6 +213,10 @@
   {
    "t": "2026-12-26 13:00:00",
    "twr": 3.5941
+  },
+  {
+   "t": "2026-12-26 21:00:00",
+   "twr": 3.8134
   }
  ],
  "trades": [
@@ -820,12 +824,23 @@
    "pnl": 16557,
    "pnl_pct": 0.9,
    "hold": "2일 16시간"
+  },
+  {
+   "sym": "ETH",
+   "entry_t": "2026-12-24 05:00:00",
+   "entry_p": 2054000,
+   "exit_t": "2026-12-26 21:00:00",
+   "exit_p": 2126000,
+   "amount": 1929854,
+   "pnl": 63492,
+   "pnl_pct": 3.4,
+   "hold": "2일 16시간"
   }
  ],
  "stats": {
-  "trades": 55,
-  "win_rate": 30.91,
-  "avg_trade_pct": 0.3104,
+  "trades": 56,
+  "win_rate": 32.14,
+  "avg_trade_pct": 0.3655,
   "max_dd_pct": -2.9095,
   "max_dd_mtm_pct": -4.0794
  },
@@ -1475,7 +1490,7 @@
   },
   {
    "d": "2026-12-26",
-   "eq": 1.037883,
+   "eq": 1.038134,
    "eq_min": 1.037633,
    "eq_max": 1.040216
   }
@@ -1565,12 +1580,12 @@
    "from": "2026-12-01",
    "to": null,
    "in_progress": true,
-   "trades": 5,
-   "wins": 2,
+   "trades": 6,
+   "wins": 3,
    "losses": 3,
-   "pnl": -81723,
-   "ret_pct": -0.2718,
-   "cum_pct": 3.5941
+   "pnl": -18231,
+   "ret_pct": -0.0606,
+   "cum_pct": 3.8134
   }
  ],
  "channel_url": "https://t.me/basu_proof",
