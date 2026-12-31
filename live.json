@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-31 22:06:11",
+ "generated_at": "2027-01-01 00:01:17",
  "asof": "2026-12-31 09:00:00",
  "start_date": "2026-06-19",
  "capital_history": [
@@ -1621,23 +1621,30 @@
   },
   {
    "month": "2026-12",
-   "label": "12월(진행 중)",
+   "label": "12월",
    "from": "2026-12-01",
-   "to": null,
-   "in_progress": true,
+   "to": "2026-12-31",
+   "in_progress": false,
    "trades": 7,
    "wins": 3,
    "losses": 4,
    "pnl": -65250,
    "ret_pct": -0.217,
    "cum_pct": 3.651
+  },
+  {
+   "month": "2027-01",
+   "label": "1월(진행 중)",
+   "from": "2027-01-01",
+   "to": null,
+   "in_progress": true,
+   "trades": 0,
+   "wins": 0,
+   "losses": 0,
+   "pnl": 0,
+   "ret_pct": 0.0,
+   "cum_pct": 3.651
   }
  ],
- "channel_url": "https://t.me/basu_proof",
- "ytd": {
-  "year": 2026,
-  "asof": "2026-12-31",
-  "basu_pct": 2.61,
-  "btc_pct": -47.49
- }
+ "channel_url": "https://t.me/basu_proof"
 }
