@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-31 09:00:24",
- "asof": "2026-12-28 09:00:00",
+ "generated_at": "2026-12-31 10:00:44",
+ "asof": "2026-12-31 09:00:00",
  "start_date": "2026-06-19",
  "capital_history": [
   {
@@ -16,7 +16,7 @@
  ],
  "realized_pnl": 278037,
  "twr_pct": 3.651,
- "open_positions": 0,
+ "open_positions": 1,
  "equity_steps": [
   {
    "t": "2026-06-19 00:00:00",
